@@ -108,6 +108,9 @@
     .provider-caption strong { display: block; font-family: var(--serif); font-size: 1.25rem; font-weight: 500; }
     .provider-caption span { color: rgba(255,255,255,.76); font-size: .78rem; }
     .about-copy > p:not(.eyebrow) { color: var(--muted); }
+    .about-bio { display: grid; grid-template-columns: minmax(0, 1fr) 125px; gap: 18px; align-items: center; }
+    .about-bio p { margin: 0; }
+    .about-bio img { width: 125px; height: auto; }
     .about-facts { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 24px; margin-top: 28px; padding-top: 23px; border-top: 1px solid var(--line); }
     .about-fact strong { display: block; margin-bottom: 3px; color: var(--blue); font-size: .9rem; }
     .about-fact span { color: var(--muted); font-size: .84rem; }
@@ -148,6 +151,9 @@
     .site-footer { background: #10283d; color: rgba(255,255,255,.78); }
     .footer-main { display: grid; grid-template-columns: 150px 1fr auto; gap: 36px; align-items: center; padding: 38px 0; }
     .footer-mark { width: 112px; aspect-ratio: 1; border-radius: 50%; object-fit: cover; }
+    .footer-membership { display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 20px 24px 26px; border-top: 1px solid rgba(255,255,255,.15); }
+    .footer-membership img { width: 88px; max-height: 72px; object-fit: contain; }
+    .footer-membership p { margin: 0; color: rgba(255,255,255,.72); font-size: .78rem; text-align: center; }
     .footer-copy strong { display: block; margin-bottom: 3px; color: var(--white); font-family: var(--serif); font-size: 1.4rem; font-weight: 500; }
     .footer-copy p { margin: 0; font-size: .84rem; }
     .footer-nav { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px 17px; }
@@ -328,9 +334,10 @@
     <section class="section about" id="about" aria-labelledby="about-title">
       <div class="container about-grid">
         <div class="provider-photo">
-          <img src="./images/dpc-provider.jpg" alt="Irina Danilova, MSN, AGPCNP" loading="lazy">
+          <img src="./images/dpc-provider.jpg" alt="Irina Danilova, MSN, APRN, AGNP-C, MSCP" loading="lazy">
           <div class="provider-caption">
-            <strong>Irina Danilova, MSN, AGPCNP</strong>
+            <strong>Irina Danilova</strong>
+            <strong>MSN, APRN, AGNP-C, MSCP</strong>
             <span>Founder &amp; Primary Care Provider</span>
           </div>
         </div>
@@ -338,7 +345,10 @@
           <p class="eyebrow">About Aurora</p>
           <h2 id="about-title">Built around trust, continuity, and care that feels human.</h2>
           <p>Aurora Clinic, LLC is the home of three distinct services: Aurora Adult Primary Care, 1111DOT, and Sarasota Direct Primary Care. Each is shaped by the same commitment to thoughtful, evidence-based care and a real relationship with your provider.</p>
-          <p>Our founder, Irina Danilova, is a board-certified adult-gerontology primary care nurse practitioner with more than 20 years of healthcare experience. She and the team serve adults throughout Sarasota, Lakewood Ranch, and Bradenton.</p>
+          <div class="about-bio">
+            <p>Our founder, Irina Danilova, is a board-certified adult-gerontology primary care nurse practitioner and a Menopause Society Certified Practitioner (MSCP), with more than 20 years of healthcare experience. She and the team serve adults throughout Sarasota, Lakewood Ranch, and Bradenton.</p>
+            <img src="./images/menopause.png" alt="The Menopause Society Certified Practitioner">
+          </div>
           <div class="about-facts">
             <div class="about-fact"><strong>Three focused services</strong><span>Care for different needs and stages</span></div>
             <div class="about-fact"><strong>One local team</strong><span>Based in Sarasota, Florida</span></div>
@@ -425,7 +435,7 @@
             <li><strong>Phone</strong><a href="tel:9413121633">(941) 312-1633</a></li>
             <li><strong>Email</strong><a href="mailto:info@myauroraclinic.com">info@myauroraclinic.com</a></li>
             <li><strong>Address</strong><span>405 Interstate Blvd Unit C<br>Sarasota, FL 34240</span></li>
-            <li><strong>Hours</strong><span>9:00 AM–5:00 PM, Monday–Friday<br>Saturday and Sunday: Closed</span></li>
+            <li><strong>Hours of operation</strong><span>9:00 AM–5:00 PM, Monday–Friday<br>Saturday and Sunday: Closed</span></li>
           </ul>
           <a class="map-link" href="https://maps.google.com/?q=405+Interstate+Blvd+Unit+C+Sarasota+FL+34240" target="_blank" rel="noopener noreferrer">View on Google Maps <span aria-hidden="true">&rarr;</span></a>
         </div>
@@ -451,6 +461,10 @@
     </div>
     <div class="footer-bottom">
       <div class="container"><span>&copy; <span id="year">2026</span> Aurora Clinic, LLC. All rights reserved.</span><span>Care with time, trust, and purpose.</span></div>
+    </div>
+    <div class="footer-membership">
+      <img src="./images/Chamber.png" alt="Manatee Chamber of Commerce logo" loading="lazy">
+      <p>Proud member of Manatee Chamber of Commerce</p>
     </div>
   </footer>
 
